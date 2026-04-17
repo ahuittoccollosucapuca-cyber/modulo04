@@ -32,10 +32,7 @@ class MainActivity : ComponentActivity() {
 
 @Composable
 fun Greeting(name: String, modifier: Modifier = Modifier) {
-    Text(
-        text = "Bienvenido, usuario de Compañero A",
-        modifier = modifier
-    )
+    Text("Texto de conflicto desde Main")
 }
 
 @Preview(showBackground = true)
