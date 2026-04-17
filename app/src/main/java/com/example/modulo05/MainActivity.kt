@@ -33,7 +33,7 @@ class MainActivity : ComponentActivity() {
 @Composable
 fun Greeting(name: String, modifier: Modifier = Modifier) {
     Text(
-        text = "Bienvenido, usuario de Compañero A",
+        text = "Bienvenido, usuario de Compañero B",
         modifier = modifier
     )
 }
